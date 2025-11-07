@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: notes-app
+
+  data:
+    mongodb:
+      host: ${MONGO_HOST:localhost}
+      port: ${MONGO_PORT:27017}
+      database: ${MONGO_DATABASE:notesdb}
+      auto-index-creation: true
+
+server:
+  port: 8080
+
+logging:
+  level:
+    com.qoq.notes: DEBUG
+    org.springframework.data.mongodb: DEBUG
